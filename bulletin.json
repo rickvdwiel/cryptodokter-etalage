@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-11-28T06:41:47Z",
+  "generated_at": "2026-11-29T06:46:23Z",
   "disclaimer": "Context only. No investment advice. Paper trading only.",
   "items": [
     {
-      "id": "uniswap-v3-s-decreaseliquidity-call-is-not-the-f-748df211",
-      "title": "Uniswap v3’s decreaseLiquidity call is not the final wallet transfer",
-      "url": "https://cryptofocus.nl/nieuws/uniswap-v3-decrease-liquidity-collect-wallet-transfer/",
+      "id": "a-1-slippage-limit-can-still-accept-a-crypto-swa-ba389b97",
+      "title": "A 1% slippage limit can still accept a crypto swap 20% below a reference price",
+      "url": "https://cryptofocus.nl/nieuws/crypto/crypto-swap-slippage-limit-price-impact-minimum-output/",
       "source": "CryptoFocus",
-      "published_at": "2026-11-28T04:10:16Z",
+      "published_at": "2026-11-29T04:10:16Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "den-s-jonah-erlich-says-its-onchain-rules-block--0afac6f7",
-      "title": "Den’s Jonah Erlich Says Its Onchain Rules Block Rogue Transfers Even if Den Is Hacked",
-      "url": "https://unchainedcrypto.com/dens-jonah-erlich-says-its-onchain-rules-block-rogue-transfers-even-if-den-is-hacked/",
-      "source": "Unchained",
-      "published_at": "2026-11-27T21:38:29Z",
+      "id": "bank-of-japan-brengt-verbanden-tussen-stablecoin-98cb0299",
+      "title": "Bank of Japan brengt verbanden tussen stablecoins en centraal bankgeld in kaart",
+      "url": "https://cryptonews.com/nl/news/bank-of-japan-brengt-verbanden-tussen-stablecoins-en-centraal-bankgeld-in/",
+      "source": "Cryptonews NL",
+      "published_at": "2026-11-29T02:44:25Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "franklin-templeton-makes-room-for-hype-in-crypto-6466ce93",
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T21:15:29Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "xrp-staat-voor-grote-uitbreiding-nog-maar-n-stem-fc316b59",
-      "title": "XRP staat voor grote uitbreiding: nog maar één stem nodig",
-      "url": "https://newsbit.nl/xrp-staat-voor-belangrijke-doorbraak-nog-een-stem-nodig/",
-      "source": "Newsbit",
-      "published_at": "2026-11-27T21:11:00Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "china-stelt-regels-vast-voor-vrijwillige-identit-8bb1977b",
-      "title": "China stelt regels vast voor vrijwillige identiteit op blockchain",
-      "url": "https://www.crypto-insiders.nl/nieuws/overheid-en-regulatie/china-stelt-regels-vast-voor-vrijwillige-identiteit-op-blockchain/",
+      "id": "xrp-fonds-trekt-geld-aan-terwijl-bitcoinfondsen--46476cef",
+      "title": "XRP-fonds trekt geld aan terwijl bitcoinfondsen leeglopen",
+      "url": "https://www.crypto-insiders.nl/nieuws/ripple/xrp-fonds-trekt-geld-aan-terwijl-bitcoinfondsen-leeglopen/",
       "source": "Crypto Insiders",
-      "published_at": "2026-11-27T21:03:00Z",
+      "published_at": "2026-11-28T21:01:00Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "bank-of-japan-explores-bringing-stablecoins-and--db031558",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "source": "Decrypt",
+      "published_at": "2026-11-28T17:01:02Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "justin-sun-calls-for-trump-family-linked-wlfi-to-b41b27fb",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-28T13:28:00Z",
       "category": "news",
       "sentiment": null
     },
