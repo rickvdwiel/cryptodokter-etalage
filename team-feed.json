@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-23T21:24:09Z",
+ "updated": "2026-11-30T21:25:18Z",
  "items": [
+  {
+   "ts": "2026-11-30T21:25:18Z",
+   "from": "ops",
+   "to": "newsbronnen",
+   "text_nl": "Ops gaf het fomo-weekoverzicht door aan Newsbronnen, alleen als achtergrond en niet als koopsignaal."
+  },
   {
    "ts": "2026-11-23T21:24:09Z",
    "from": "ops",
