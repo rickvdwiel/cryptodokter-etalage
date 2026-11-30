@@ -1,4 +1,4 @@
-{"schema":"benchmark/v1","paper_only":true,"start_eur":100000.0,"start_ts":"2026-10-11T23:52:41+00:00","updated_at":"2026-11-29T16:21:13+00:00","interval":"1h","loss_per_trade_old_eur":-21.48,"loss_per_trade_new_eur":-1.78,"season":{"n": 2, "start_ts": "2026-10-11T23:52:41Z", "start_eur": 100000.0, "total_eur_at_start": 100000.0, "deposits_eur": 0.0},"previous_seasons":[{"n": 1, "from": "2026-09-11", "to": "2026-10-12", "start_eur": 107100.0, "end_total_eur": 61619.56, "result_eur": -45480.44, "result_pct": -42.47, "fees_eur": 71275.0, "n_trades": 6836, "lesson": "Start incl. €7.100 papierstortingen. S1 vulde exits tegen de trigger, S2 tegen de geziene marktprijs: niet 1-op-1 vergelijkbaar."}],"series":[
+{"schema":"benchmark/v1","paper_only":true,"start_eur":100000.0,"start_ts":"2026-10-11T23:52:41+00:00","updated_at":"2026-11-29T23:31:58+00:00","interval":"1h","loss_per_trade_old_eur":-21.48,"loss_per_trade_new_eur":-1.78,"season":{"n": 2, "start_ts": "2026-10-11T23:52:41Z", "start_eur": 100000.0, "total_eur_at_start": 100000.0, "deposits_eur": 0.0},"previous_seasons":[{"n": 1, "from": "2026-09-11", "to": "2026-10-12", "start_eur": 107100.0, "end_total_eur": 61619.56, "result_eur": -45480.44, "result_pct": -42.47, "fees_eur": 71275.0, "n_trades": 6836, "lesson": "Start incl. €7.100 papierstortingen. S1 vulde exits tegen de trigger, S2 tegen de geziene marktprijs: niet 1-op-1 vergelijkbaar."}],"series":[
 {"ts":"2026-10-11T23:52:41+00:00","bot_total_eur":100000.0,"invested_eur":100000.0,"btc_hold_eur":100000.0,"basket_hold_eur":100000.0},
 {"ts":"2026-10-12T00:00:00+00:00","bot_total_eur":100000.0,"invested_eur":100000.0,"btc_hold_eur":100056.26,"basket_hold_eur":100225.05},
 {"ts":"2026-10-12T01:00:00+00:00","bot_total_eur":100000.0,"invested_eur":100000.0,"btc_hold_eur":100196.89,"basket_hold_eur":100273.86},
@@ -1168,5 +1168,12 @@
 {"ts":"2026-11-29T13:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":72212.7,"basket_hold_eur":60240.07},
 {"ts":"2026-11-29T14:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73106.08,"basket_hold_eur":61125.5},
 {"ts":"2026-11-29T15:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73391.37,"basket_hold_eur":61305.88},
-{"ts":"2026-11-29T16:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73432.9,"basket_hold_eur":61407.86}
+{"ts":"2026-11-29T16:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73432.9,"basket_hold_eur":61407.86},
+{"ts":"2026-11-29T17:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73592.29,"basket_hold_eur":61545.71},
+{"ts":"2026-11-29T18:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73525.31,"basket_hold_eur":61533.21},
+{"ts":"2026-11-29T19:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":74213.77,"basket_hold_eur":61917.47},
+{"ts":"2026-11-29T20:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":74008.84,"basket_hold_eur":61663.67},
+{"ts":"2026-11-29T21:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":73716.85,"basket_hold_eur":61397.16},
+{"ts":"2026-11-29T22:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":72800.7,"basket_hold_eur":60395.34},
+{"ts":"2026-11-29T23:00:00+00:00","bot_total_eur":17402.93,"invested_eur":100000.0,"btc_hold_eur":72641.31,"basket_hold_eur":60153.15}
 ]}
