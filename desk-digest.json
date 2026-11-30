@@ -1,14 +1,14 @@
 {
   "schema": "desk-digest/v1",
   "paper_only": true,
-  "updated_at": "2026-11-27T16:54:36+01:00",
-  "digest_date": "2026-11-27",
-  "measured_at": "2026-11-27T16:54:36+01:00",
-  "window_4h_utc": "11:54-15:54",
+  "updated_at": "2026-11-30T16:47:00+01:00",
+  "digest_date": "2026-11-30",
+  "measured_at": "2026-11-30T16:47:00+01:00",
+  "window_4h_utc": "11:46-15:46",
   "season": "s2",
   "season_start_utc": "2026-10-11T23:52:41Z",
   "verdict": "HOLD",
-  "headline": "Desk-digest: 4u 0 trades; 8u 1 trade MONKY rug −€25,11; 72u 16 trades PF 0,19 −€86; seizoen s2 −€82.597, totaal €17.403",
+  "headline": "Desk-digest: 4u/8u/72u 0 trades; seizoen s2 −€82.597, totaal €17.403",
   "metrics_4h": {
     "exits": 0,
     "winrate_pct": null,
@@ -19,12 +19,12 @@
     "fees_per_hour_eur": 0
   },
   "metrics_8h": {
-    "exits": 1,
-    "winrate_pct": 0.0,
-    "profit_factor": 0.0,
-    "expectancy_eur": -25.11,
-    "net_eur": -25.11,
-    "fees_eur": 0.06
+    "exits": 0,
+    "winrate_pct": null,
+    "profit_factor": null,
+    "expectancy_eur": null,
+    "net_eur": 0,
+    "fees_eur": 0
   },
   "metrics_season": {
     "exits": 970,
@@ -36,7 +36,7 @@
     "total_eur": 17402.93
   },
   "summary_nl": [
-    "Laatste 4u: geen exits, fees €0. 8u: 1 exit (MONKY RUG_EXIT −€25,11, fees €0,06). 72u: 16 exits, WR 43,8%, PF 0,19, −€86.",
-    "Sinds seizoensstart s2: 970 exits, WR 36,9%, PF 0,594, totaal €17.403 (−€82.597), fees €9.243. Eén web.server (pid 9230), laatste tick 16:54 NL, 0 open. Paper-only."
+    "Laatste 4u, 8u en 72u: geen exits, fees €0.",
+    "Sinds seizoensstart s2: totaal €17.403 (−€82.597), PF 0,594, fees €9.243 (cijfers ongewijzigd sinds vrijdag). Eén web.server (pid 6378), laatste tick 16:46 NL, 0 open. Paper-only."
   ]
 }
