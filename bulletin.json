@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-11-29T06:46:23Z",
+  "generated_at": "2026-11-30T06:44:30Z",
   "disclaimer": "Context only. No investment advice. Paper trading only.",
   "items": [
     {
-      "id": "a-1-slippage-limit-can-still-accept-a-crypto-swa-ba389b97",
-      "title": "A 1% slippage limit can still accept a crypto swap 20% below a reference price",
-      "url": "https://cryptofocus.nl/nieuws/crypto/crypto-swap-slippage-limit-price-impact-minimum-output/",
-      "source": "CryptoFocus",
-      "published_at": "2026-11-29T04:10:16Z",
+      "id": "pots-money-gehackt-ibs-token-verliest-alle-waard-9b9a976b",
+      "title": "Pots Money gehackt: IBS-token verliest alle waarde",
+      "url": "https://nieuws.crypto.nl/altcoin-nieuws/pots-money-gehackt-ibs-token-verliest-alle-waarde/",
+      "source": "Crypto-NL",
+      "published_at": "2026-11-30T06:40:00Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "bank-of-japan-brengt-verbanden-tussen-stablecoin-98cb0299",
-      "title": "Bank of Japan brengt verbanden tussen stablecoins en centraal bankgeld in kaart",
-      "url": "https://cryptonews.com/nl/news/bank-of-japan-brengt-verbanden-tussen-stablecoins-en-centraal-bankgeld-in/",
-      "source": "Cryptonews NL",
-      "published_at": "2026-11-29T02:44:25Z",
+      "id": "crypto-wekker-banenrapport-wordt-de-grote-test-v-34576807",
+      "title": "Crypto wekker: banenrapport wordt de grote test voor Bitcoin deze week",
+      "url": "https://newsbit.nl/crypto-wekker-bitcoin-herpakt-60-000-maar-blijft-kwetsbaar/",
+      "source": "Newsbit",
+      "published_at": "2026-11-30T06:03:16Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "xrp-fonds-trekt-geld-aan-terwijl-bitcoinfondsen--46476cef",
-      "title": "XRP-fonds trekt geld aan terwijl bitcoinfondsen leeglopen",
-      "url": "https://www.crypto-insiders.nl/nieuws/ripple/xrp-fonds-trekt-geld-aan-terwijl-bitcoinfondsen-leeglopen/",
+      "id": "21-beveiligingsexperts-vormen-groep-wat-betekent-d8244209",
+      "title": "21 beveiligingsexperts vormen groep: wat betekent dit voor Bitcoin?",
+      "url": "https://www.crypto-insiders.nl/nieuws/bitcoin/21-beveiligingsexperts-vormen-groep-wat-betekent-dit-voor-bitcoin/",
       "source": "Crypto Insiders",
-      "published_at": "2026-11-28T21:01:00Z",
+      "published_at": "2026-11-30T05:03:00Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "bank-of-japan-explores-bringing-stablecoins-and--db031558",
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "source": "Decrypt",
-      "published_at": "2026-11-28T17:01:02Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "justin-sun-calls-for-trump-family-linked-wlfi-to-b41b27fb",
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+      "id": "anthropic-lattice-breakthrough-report-k-shaped-c-0fd567f9",
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
       "source": "Cointelegraph",
-      "published_at": "2026-11-28T13:28:00Z",
+      "published_at": "2026-11-29T23:10:47Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "trump-backed-crypto-token-takes-another-dive-41d0496a",
+      "title": "Trump-backed crypto token takes another dive",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "source": "TechCrunch",
+      "published_at": "2026-11-29T18:38:49Z",
       "category": "news",
       "sentiment": null
     },
