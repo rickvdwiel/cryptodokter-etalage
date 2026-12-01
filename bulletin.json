@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-11-30T06:44:30Z",
+  "generated_at": "2026-12-01T06:40:33Z",
   "disclaimer": "Context only. No investment advice. Paper trading only.",
   "items": [
     {
-      "id": "pots-money-gehackt-ibs-token-verliest-alle-waard-9b9a976b",
-      "title": "Pots Money gehackt: IBS-token verliest alle waarde",
-      "url": "https://nieuws.crypto.nl/altcoin-nieuws/pots-money-gehackt-ibs-token-verliest-alle-waarde/",
-      "source": "Crypto-NL",
-      "published_at": "2026-11-30T06:40:00Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "crypto-wekker-banenrapport-wordt-de-grote-test-v-34576807",
-      "title": "Crypto wekker: banenrapport wordt de grote test voor Bitcoin deze week",
-      "url": "https://newsbit.nl/crypto-wekker-bitcoin-herpakt-60-000-maar-blijft-kwetsbaar/",
-      "source": "Newsbit",
-      "published_at": "2026-11-30T06:03:16Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "21-beveiligingsexperts-vormen-groep-wat-betekent-d8244209",
-      "title": "21 beveiligingsexperts vormen groep: wat betekent dit voor Bitcoin?",
-      "url": "https://www.crypto-insiders.nl/nieuws/bitcoin/21-beveiligingsexperts-vormen-groep-wat-betekent-dit-voor-bitcoin/",
+      "id": "amerikaanse-vacaturecijfers-vandaag-bekend-waaro-97a9f1fa",
+      "title": "Amerikaanse vacaturecijfers vandaag bekend: waarom Bitcoin meekijkt",
+      "url": "https://www.crypto-insiders.nl/nieuws/overheid-en-regulatie/amerikaanse-vacaturecijfers-vandaag-bekend-waarom-bitcoin-meekijkt/",
       "source": "Crypto Insiders",
-      "published_at": "2026-11-30T05:03:00Z",
+      "published_at": "2026-12-01T06:17:00Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "anthropic-lattice-breakthrough-report-k-shaped-c-0fd567f9",
-      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+      "id": "crypto-wekker-bitcoin-herpakt-60-000-na-bloedrod-fc472c26",
+      "title": "Crypto wekker: Bitcoin herpakt $60.000 na bloedrode novembermaand",
+      "url": "https://newsbit.nl/crypto-wekker-bitcoin-herpakt-60-000-na-bloedrode-novembermaand/",
+      "source": "Newsbit",
+      "published_at": "2026-12-01T06:01:00Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "crypto-exchanges-hold-13-9b-in-bitcoin-outside-o-25f87c32",
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
       "source": "Cointelegraph",
-      "published_at": "2026-11-29T23:10:47Z",
+      "published_at": "2026-12-01T04:30:35Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "trump-backed-crypto-token-takes-another-dive-41d0496a",
-      "title": "Trump-backed crypto token takes another dive",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "source": "TechCrunch",
-      "published_at": "2026-11-29T18:38:49Z",
+      "id": "silent-payments-recovery-can-find-bitcoin-funds--2b05102c",
+      "title": "Silent Payments recovery can find bitcoin funds before rebuilding their history",
+      "url": "https://cryptofocus.nl/english/silent-payments-recovery-unspent-bitcoin-full-history/",
+      "source": "CryptoFocus",
+      "published_at": "2026-12-01T04:10:16Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "bitcoin-researchers-propose-quantum-resistant-si-e1c736da",
+      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "source": "Decrypt",
+      "published_at": "2026-11-30T23:26:02Z",
       "category": "news",
       "sentiment": null
     },
