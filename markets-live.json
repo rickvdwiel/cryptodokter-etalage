@@ -1,14 +1,14 @@
 {
  "schema": "markets-live/v1",
  "paper_only": true,
- "updated": "2026-12-02T15:20:04Z",
+ "updated": "2026-12-02T15:32:32Z",
  "markets": {
   "commodities": {
    "mode": "paper",
    "updated": "2026-12-02T15:20:00Z",
    "start_eur": 30000.0,
-   "total_eur": 29522.07,
-   "result_eur": -477.93,
+   "total_eur": 29502.33,
+   "result_eur": -497.67,
    "n_trades": 10,
    "n_trades_week": 3,
    "best_trades_week": [
@@ -40,12 +40,12 @@
      "name": "Goud",
      "entry_ts": "2026-12-02T14:30:00Z",
      "entry_px": 333.95,
-     "last_px": 334.05,
-     "last_px_source": "koers 16:20",
+     "last_px": 333.43,
+     "last_px_source": "koers 16:32",
      "units": 2.492679,
-     "value_eur": 832.68,
-     "pnl_eur": -0.65,
-     "pnl_pct": -0.08,
+     "value_eur": 831.13,
+     "pnl_eur": -2.2,
+     "pnl_pct": -0.26,
      "reason_nl": "Gekocht: op 01-12 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -53,12 +53,12 @@
      "name": "Zilver",
      "entry_ts": "2026-12-02T14:30:00Z",
      "entry_px": 39.99,
-     "last_px": 39.97,
-     "last_px_source": "koers 16:20",
+     "last_px": 39.78,
+     "last_px_source": "koers 16:32",
      "units": 38.054547,
-     "value_eur": 1521.04,
-     "pnl_eur": -2.66,
-     "pnl_pct": -0.17,
+     "value_eur": 1513.62,
+     "pnl_eur": -10.08,
+     "pnl_pct": -0.66,
      "reason_nl": "Gekocht: op 01-12 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -66,12 +66,12 @@
      "name": "Olie",
      "entry_ts": "2026-12-01T14:30:00Z",
      "entry_px": 144.4,
-     "last_px": 146.32,
-     "last_px_source": "koers 16:19",
+     "last_px": 145.68,
+     "last_px_source": "koers 16:31",
      "units": 16.838519,
-     "value_eur": 2463.81,
-     "pnl_eur": 29.23,
-     "pnl_pct": 1.2,
+     "value_eur": 2453.04,
+     "pnl_eur": 18.46,
+     "pnl_pct": 0.76,
      "reason_nl": "Gekocht: op 30-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     }
    ],
@@ -666,8 +666,8 @@
       "px": 330.62
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 334.05
+      "t": "2026-12-02T15:32:00Z",
+      "px": 333.43
      }
     ],
     "SLV": [
@@ -1148,8 +1148,8 @@
       "px": 39.02
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 39.97
+      "t": "2026-12-02T15:32:00Z",
+      "px": 39.78
      }
     ],
     "USO": [
@@ -1630,8 +1630,8 @@
       "px": 143.55
      },
      {
-      "t": "2026-12-02T15:19:00Z",
-      "px": 146.32
+      "t": "2026-12-02T15:31:00Z",
+      "px": 145.68
      }
     ]
    }
@@ -1640,8 +1640,8 @@
    "mode": "paper",
    "updated": "2026-12-02T15:20:00Z",
    "start_eur": 70000.0,
-   "total_eur": 66520.94,
-   "result_eur": -3479.06,
+   "total_eur": 66484.41,
+   "result_eur": -3515.59,
    "n_trades": 22,
    "n_trades_week": 2,
    "best_trades_week": [
@@ -1667,12 +1667,12 @@
      "name": "S&P 500",
      "entry_ts": "2026-11-30T14:30:00Z",
      "entry_px": 733.35,
-     "last_px": 738.43,
-     "last_px_source": "koers 16:20",
+     "last_px": 737.78,
+     "last_px_source": "koers 16:32",
      "units": 4.540581,
-     "value_eur": 3352.89,
-     "pnl_eur": 19.56,
-     "pnl_pct": 0.59,
+     "value_eur": 3349.95,
+     "pnl_eur": 16.62,
+     "pnl_pct": 0.5,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1680,12 +1680,12 @@
      "name": "AEX",
      "entry_ts": "2026-11-30T08:00:00Z",
      "entry_px": 110.6,
-     "last_px": 111.7,
-     "last_px_source": "koers 15:59",
+     "last_px": 111.58,
+     "last_px_source": "koers 16:16",
      "units": 22.558861,
-     "value_eur": 2519.82,
-     "pnl_eur": 19.82,
-     "pnl_pct": 0.79,
+     "value_eur": 2517.12,
+     "pnl_eur": 17.12,
+     "pnl_pct": 0.68,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1693,12 +1693,12 @@
      "name": "Apple",
      "entry_ts": "2026-10-13T13:30:00Z",
      "entry_px": 355.24,
-     "last_px": 351.04,
-     "last_px_source": "koers 16:20",
+     "last_px": 351.18,
+     "last_px_source": "koers 16:32",
      "units": 11.954914,
-     "value_eur": 4196.59,
-     "pnl_eur": -54.92,
-     "pnl_pct": -1.29,
+     "value_eur": 4198.33,
+     "pnl_eur": -53.19,
+     "pnl_pct": -1.25,
      "reason_nl": "Gekocht: op 12-10 lag de koers op 4 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1706,12 +1706,12 @@
      "name": "Alphabet",
      "entry_ts": "2026-11-30T14:30:00Z",
      "entry_px": 294.31,
-     "last_px": 291.98,
-     "last_px_source": "koers 16:20",
+     "last_px": 291.94,
+     "last_px_source": "koers 16:32",
      "units": 19.408487,
-     "value_eur": 5666.89,
-     "pnl_eur": -51.47,
-     "pnl_pct": -0.9,
+     "value_eur": 5666.11,
+     "pnl_eur": -52.24,
+     "pnl_pct": -0.91,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1719,12 +1719,12 @@
      "name": "Amazon",
      "entry_ts": "2026-11-30T14:30:00Z",
      "entry_px": 259.9,
-     "last_px": 263.96,
-     "last_px_source": "koers 16:20",
+     "last_px": 262.02,
+     "last_px_source": "koers 16:32",
      "units": 16.014417,
-     "value_eur": 4227.17,
-     "pnl_eur": 60.5,
-     "pnl_pct": 1.45,
+     "value_eur": 4196.02,
+     "pnl_eur": 29.35,
+     "pnl_pct": 0.7,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 3 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1732,12 +1732,12 @@
      "name": "Nvidia",
      "entry_ts": "2026-12-02T14:30:00Z",
      "entry_px": 153.07,
-     "last_px": 150.37,
-     "last_px_source": "koers 16:20",
+     "last_px": 150.21,
+     "last_px_source": "koers 16:32",
      "units": 4.450473,
-     "value_eur": 669.23,
-     "pnl_eur": -12.75,
-     "pnl_pct": -1.87,
+     "value_eur": 668.53,
+     "pnl_eur": -13.46,
+     "pnl_pct": -1.97,
      "reason_nl": "Gekocht: op 01-12 lag de koers op 2 van de 4 termijnen hoger dan ervoor."
     }
    ],
@@ -2332,8 +2332,8 @@
       "px": 351.19
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 351.04
+      "t": "2026-12-02T15:32:00Z",
+      "px": 351.18
      }
     ],
     "AMZN": [
@@ -2814,8 +2814,8 @@
       "px": 262.48
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 263.96
+      "t": "2026-12-02T15:32:00Z",
+      "px": 262.02
      }
     ],
     "GOOGL": [
@@ -3296,8 +3296,8 @@
       "px": 299.98
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 291.98
+      "t": "2026-12-02T15:32:00Z",
+      "px": 291.94
      }
     ],
     "IAEX.AS": [
@@ -3778,8 +3778,8 @@
       "px": 110.62
      },
      {
-      "t": "2026-12-02T14:59:00Z",
-      "px": 111.7
+      "t": "2026-12-02T15:16:00Z",
+      "px": 111.58
      }
     ],
     "MSFT": [
@@ -4260,8 +4260,8 @@
       "px": 475.46
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 473.29
+      "t": "2026-12-02T15:32:00Z",
+      "px": 472.07
      }
     ],
     "NVDA": [
@@ -4742,8 +4742,8 @@
       "px": 156.67
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 150.37
+      "t": "2026-12-02T15:32:00Z",
+      "px": 150.21
      }
     ],
     "SPY": [
@@ -5224,8 +5224,8 @@
       "px": 739.05
      },
      {
-      "t": "2026-12-02T15:20:00Z",
-      "px": 738.43
+      "t": "2026-12-02T15:32:00Z",
+      "px": 737.78
      }
     ]
    }
