@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-01T06:40:33Z",
+  "generated_at": "2026-12-02T06:46:18Z",
   "disclaimer": "Context only. No investment advice. Paper trading only.",
   "items": [
     {
-      "id": "amerikaanse-vacaturecijfers-vandaag-bekend-waaro-97a9f1fa",
-      "title": "Amerikaanse vacaturecijfers vandaag bekend: waarom Bitcoin meekijkt",
-      "url": "https://www.crypto-insiders.nl/nieuws/overheid-en-regulatie/amerikaanse-vacaturecijfers-vandaag-bekend-waarom-bitcoin-meekijkt/",
-      "source": "Crypto Insiders",
-      "published_at": "2026-12-01T06:17:00Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "crypto-wekker-bitcoin-herpakt-60-000-na-bloedrod-fc472c26",
-      "title": "Crypto wekker: Bitcoin herpakt $60.000 na bloedrode novembermaand",
-      "url": "https://newsbit.nl/crypto-wekker-bitcoin-herpakt-60-000-na-bloedrode-novembermaand/",
+      "id": "sterke-amerikaanse-economie-is-slecht-nieuws-voo-b90873cc",
+      "title": "Sterke Amerikaanse economie is slecht nieuws voor aandelen en Bitcoin",
+      "url": "https://newsbit.nl/amerikaanse-rente-door-5-komt-het-beursherstel-alweer-ten-einde/",
       "source": "Newsbit",
-      "published_at": "2026-12-01T06:01:00Z",
+      "published_at": "2026-12-02T06:44:00Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "crypto-exchanges-hold-13-9b-in-bitcoin-outside-o-25f87c32",
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
+      "id": "here-s-what-happened-in-crypto-today-dbbfea56",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "source": "Cointelegraph",
-      "published_at": "2026-12-01T04:30:35Z",
+      "published_at": "2026-12-02T06:00:00Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "silent-payments-recovery-can-find-bitcoin-funds--2b05102c",
-      "title": "Silent Payments recovery can find bitcoin funds before rebuilding their history",
-      "url": "https://cryptofocus.nl/english/silent-payments-recovery-unspent-bitcoin-full-history/",
+      "id": "american-bitcoin-moet-groot-deel-rekenkracht-ver-4a7ff9a2",
+      "title": "American Bitcoin moet groot deel rekenkracht verhuizen na deal",
+      "url": "https://www.crypto-insiders.nl/nieuws/mining/american-bitcoin-moet-groot-deel-rekenkracht-verhuizen-na-deal/",
+      "source": "Crypto Insiders",
+      "published_at": "2026-12-02T05:02:00Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "new-york-judge-bars-kalshi-from-offering-sports--805cee19",
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T04:57:34Z",
+      "category": "news",
+      "sentiment": null
+    },
+    {
+      "id": "combining-bitcoin-psbt-files-requires-the-same-u-e587ba05",
+      "title": "Combining Bitcoin PSBT files requires the same unsigned transaction",
+      "url": "https://cryptofocus.nl/english/bitcoin-psbt-combine-unsigned-transaction-conflicts/",
       "source": "CryptoFocus",
-      "published_at": "2026-12-01T04:10:16Z",
+      "published_at": "2026-12-02T04:10:16Z",
       "category": "news",
       "sentiment": null
     },
     {
-      "id": "bitcoin-researchers-propose-quantum-resistant-si-e1c736da",
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "source": "Decrypt",
-      "published_at": "2026-11-30T23:26:02Z",
-      "category": "news",
-      "sentiment": null
-    },
-    {
-      "id": "bitcoin-optech-newsletter-433-f0d4f360",
-      "title": "Bitcoin Optech Newsletter #433",
-      "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
-      "source": "Bitcoin Optech",
-      "published_at": "2026-11-27T00:00:00Z",
+      "id": "while-wall-street-sleeps-overnight-returns-in-eq-165d5247",
+      "title": "While Wall Street Sleeps: Overnight Returns in Equity Perps",
+      "url": "https://coinmetrics.substack.com/p/while-wall-street-sleeps-overnight",
+      "source": "Coin Metrics",
+      "published_at": "2026-12-01T14:03:45Z",
       "category": "outlook",
       "sentiment": "neutral"
     },
     {
-      "id": "chainalysis-nodes-london-2026-chain-our-ai-works-145cb54b",
-      "title": "Chainalysis Nodes London 2026: Chain, Our AI Workspace ‘Tips the Scales’ for Defenders",
-      "url": "https://www.chainalysis.com/blog/nodes-london-2026-chain-ai-workspace/",
-      "source": "Chainalysis",
-      "published_at": "2026-11-25T18:32:40Z",
+      "id": "what-anthropic-s-quantum-algorithms-mean-for-lat-f8067bd9",
+      "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+      "url": "https://a16zfrontier.substack.com/p/what-anthropics-quantum-algorithms",
+      "source": "a16z crypto",
+      "published_at": "2026-12-01T01:51:46Z",
       "category": "outlook",
       "sentiment": "neutral"
     },
     {
-      "id": "devcon-8-india-recap-four-days-in-mumbai-and-wha-8a387a92",
-      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
-      "url": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
+      "id": "glamsterdam-hoodi-testnet-reschedule-4f81cf8e",
+      "title": "Glamsterdam Hoodi Testnet Reschedule",
+      "url": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
       "source": "Ethereum Foundation",
-      "published_at": "2026-11-25T00:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
       "category": "outlook",
       "sentiment": "neutral"
     }
