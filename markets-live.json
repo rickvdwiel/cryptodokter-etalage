@@ -1,11 +1,11 @@
 {
  "schema": "markets-live/v1",
  "paper_only": true,
- "updated": "2026-12-02T08:24:40Z",
+ "updated": "2026-12-02T11:26:28Z",
  "markets": {
   "commodities": {
    "mode": "paper",
-   "updated": "2026-12-01T22:27:12Z",
+   "updated": "2026-12-02T09:18:15Z",
    "start_eur": 30000.0,
    "total_eur": 29502.72,
    "result_eur": -497.28,
@@ -1612,10 +1612,10 @@
   },
   "equities": {
    "mode": "paper",
-   "updated": "2026-12-01T22:27:12Z",
+   "updated": "2026-12-02T09:18:15Z",
    "start_eur": 70000.0,
-   "total_eur": 66653.78,
-   "result_eur": -3346.22,
+   "total_eur": 66661.45,
+   "result_eur": -3338.55,
    "n_trades": 22,
    "n_trades_week": 2,
    "best_trades_week": [
@@ -1654,12 +1654,12 @@
      "name": "AEX",
      "entry_ts": "2026-11-30T08:00:00Z",
      "entry_px": 110.6,
-     "last_px": 110.9,
-     "last_px_source": "koers 09:08",
+     "last_px": 111.24,
+     "last_px_source": "koers 12:02",
      "units": 22.558861,
-     "value_eur": 2501.78,
-     "pnl_eur": 1.78,
-     "pnl_pct": 0.07,
+     "value_eur": 2509.45,
+     "pnl_eur": 9.45,
+     "pnl_pct": 0.38,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -3739,8 +3739,8 @@
       "px": 110.62
      },
      {
-      "t": "2026-12-02T08:08:00Z",
-      "px": 110.9
+      "t": "2026-12-02T11:02:00Z",
+      "px": 111.24
      }
     ],
     "MSFT": [
