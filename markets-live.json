@@ -1,14 +1,14 @@
 {
  "schema": "markets-live/v1",
  "paper_only": true,
- "updated": "2026-12-02T16:04:27Z",
+ "updated": "2026-12-02T22:27:23Z",
  "markets": {
   "commodities": {
    "mode": "paper",
-   "updated": "2026-12-02T15:20:00Z",
+   "updated": "2026-12-02T22:27:03Z",
    "start_eur": 30000.0,
-   "total_eur": 29501.2,
-   "result_eur": -498.8,
+   "total_eur": 29521.64,
+   "result_eur": -478.36,
    "n_trades": 10,
    "n_trades_week": 3,
    "best_trades_week": [
@@ -40,12 +40,12 @@
      "name": "Goud",
      "entry_ts": "2026-12-02T14:30:00Z",
      "entry_px": 333.95,
-     "last_px": 334.29,
-     "last_px_source": "koers 17:04",
+     "last_px": 335.41,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 2.492679,
-     "value_eur": 833.27,
-     "pnl_eur": -0.06,
-     "pnl_pct": -0.01,
+     "value_eur": 836.07,
+     "pnl_eur": 2.74,
+     "pnl_pct": 0.33,
      "reason_nl": "Gekocht: op 01-12 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -53,12 +53,12 @@
      "name": "Zilver",
      "entry_ts": "2026-12-02T14:30:00Z",
      "entry_px": 39.99,
-     "last_px": 39.98,
-     "last_px_source": "koers 17:04",
+     "last_px": 40.25,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 38.054547,
-     "value_eur": 1521.42,
-     "pnl_eur": -2.28,
-     "pnl_pct": -0.15,
+     "value_eur": 1531.7,
+     "pnl_eur": 7.99,
+     "pnl_pct": 0.52,
      "reason_nl": "Gekocht: op 01-12 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -66,12 +66,12 @@
      "name": "Olie",
      "entry_ts": "2026-12-01T14:30:00Z",
      "entry_px": 144.4,
-     "last_px": 145.02,
-     "last_px_source": "koers 17:04",
+     "last_px": 145.46,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 16.838519,
-     "value_eur": 2441.97,
-     "pnl_eur": 7.39,
-     "pnl_pct": 0.3,
+     "value_eur": 2449.33,
+     "pnl_eur": 14.75,
+     "pnl_pct": 0.61,
      "reason_nl": "Gekocht: op 30-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     }
    ],
@@ -84,7 +84,7 @@
      "px": 333.95,
      "notional_eur": 832.42,
      "cost_eur": 0.92,
-     "status": "voorlopig",
+     "status": "bevestigd",
      "reason_nl": "Gekocht: op 01-12 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -95,7 +95,7 @@
      "px": 39.99,
      "notional_eur": 1521.8,
      "cost_eur": 1.9,
-     "status": "voorlopig",
+     "status": "bevestigd",
      "reason_nl": "Gekocht: op 01-12 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -106,7 +106,7 @@
      "px": 145.55,
      "notional_eur": 1599.25,
      "cost_eur": 2.0,
-     "status": "voorlopig",
+     "status": "bevestigd",
      "reason_nl": "Bijgekocht: op 01-12 lag de koers op 2 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -666,8 +666,8 @@
       "px": 330.62
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 334.29
+      "t": "2026-12-02T21:00:00Z",
+      "px": 335.41
      }
     ],
     "SLV": [
@@ -1148,8 +1148,8 @@
       "px": 39.02
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 39.98
+      "t": "2026-12-02T21:00:00Z",
+      "px": 40.25
      }
     ],
     "USO": [
@@ -1630,18 +1630,18 @@
       "px": 143.55
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 145.02
+      "t": "2026-12-02T21:00:00Z",
+      "px": 145.46
      }
     ]
    }
   },
   "equities": {
    "mode": "paper",
-   "updated": "2026-12-02T15:20:00Z",
+   "updated": "2026-12-02T22:27:03Z",
    "start_eur": 70000.0,
-   "total_eur": 66527.21,
-   "result_eur": -3472.79,
+   "total_eur": 66497.23,
+   "result_eur": -3502.77,
    "n_trades": 22,
    "n_trades_week": 2,
    "best_trades_week": [
@@ -1667,12 +1667,12 @@
      "name": "S&P 500",
      "entry_ts": "2026-11-30T14:30:00Z",
      "entry_px": 733.35,
-     "last_px": 738.83,
-     "last_px_source": "koers 17:04",
+     "last_px": 738.86,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 4.540581,
-     "value_eur": 3354.72,
-     "pnl_eur": 21.38,
-     "pnl_pct": 0.64,
+     "value_eur": 3354.85,
+     "pnl_eur": 21.52,
+     "pnl_pct": 0.65,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1680,12 +1680,12 @@
      "name": "AEX",
      "entry_ts": "2026-11-30T08:00:00Z",
      "entry_px": 110.6,
-     "last_px": 111.78,
-     "last_px_source": "koers 16:47",
+     "last_px": 111.7,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 22.558861,
-     "value_eur": 2521.63,
-     "pnl_eur": 21.63,
-     "pnl_pct": 0.87,
+     "value_eur": 2519.82,
+     "pnl_eur": 19.82,
+     "pnl_pct": 0.79,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1693,12 +1693,12 @@
      "name": "Apple",
      "entry_ts": "2026-10-13T13:30:00Z",
      "entry_px": 355.24,
-     "last_px": 351.08,
-     "last_px_source": "koers 17:04",
+     "last_px": 350.95,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 11.954914,
-     "value_eur": 4197.13,
-     "pnl_eur": -54.39,
-     "pnl_pct": -1.28,
+     "value_eur": 4195.58,
+     "pnl_eur": -55.94,
+     "pnl_pct": -1.32,
      "reason_nl": "Gekocht: op 12-10 lag de koers op 4 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1706,12 +1706,12 @@
      "name": "Alphabet",
      "entry_ts": "2026-11-30T14:30:00Z",
      "entry_px": 294.31,
-     "last_px": 292.83,
-     "last_px_source": "koers 17:04",
+     "last_px": 291.63,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 19.408487,
-     "value_eur": 5683.48,
-     "pnl_eur": -34.87,
-     "pnl_pct": -0.61,
+     "value_eur": 5660.1,
+     "pnl_eur": -58.26,
+     "pnl_pct": -1.02,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 1 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1719,12 +1719,12 @@
      "name": "Amazon",
      "entry_ts": "2026-11-30T14:30:00Z",
      "entry_px": 259.9,
-     "last_px": 262.9,
-     "last_px_source": "koers 17:04",
+     "last_px": 262.47,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 16.014417,
-     "value_eur": 4210.19,
-     "pnl_eur": 43.52,
-     "pnl_pct": 1.04,
+     "value_eur": 4203.3,
+     "pnl_eur": 36.64,
+     "pnl_pct": 0.88,
      "reason_nl": "Gekocht: op 27-11 lag de koers op 3 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1732,16 +1732,38 @@
      "name": "Nvidia",
      "entry_ts": "2026-12-02T14:30:00Z",
      "entry_px": 153.07,
-     "last_px": 150.93,
-     "last_px_source": "koers 17:04",
+     "last_px": 151.72,
+     "last_px_source": "officiële last_close 2026-12-02",
      "units": 4.450473,
-     "value_eur": 671.71,
-     "pnl_eur": -10.27,
-     "pnl_pct": -1.51,
+     "value_eur": 675.23,
+     "pnl_eur": -6.76,
+     "pnl_pct": -0.99,
      "reason_nl": "Gekocht: op 01-12 lag de koers op 2 van de 4 termijnen hoger dan ervoor."
     }
    ],
    "recent_fills": [
+    {
+     "symbol": "SPY",
+     "name": "S&P 500",
+     "side": "BUY",
+     "ts": "2026-12-02T14:30:00Z",
+     "px": 737.95,
+     "notional_eur": 832.46,
+     "cost_eur": 0.87,
+     "status": "bevestigd",
+     "reason_nl": "Bijgekocht: op 01-12 lag de koers op 2 van de 4 termijnen hoger dan ervoor."
+    },
+    {
+     "symbol": "AAPL",
+     "name": "Apple",
+     "side": "SELL",
+     "ts": "2026-12-02T14:30:00Z",
+     "px": 352.01,
+     "notional_eur": 3276.95,
+     "cost_eur": 3.6,
+     "status": "bevestigd",
+     "reason_nl": "Deels verkocht: op 01-12 lag de koers op 2 van de 4 termijnen lager dan ervoor."
+    },
     {
      "symbol": "GOOGL",
      "name": "Alphabet",
@@ -1750,7 +1772,7 @@
      "px": 298.42,
      "notional_eur": 2497.25,
      "cost_eur": 2.75,
-     "status": "voorlopig",
+     "status": "bevestigd",
      "reason_nl": "Bijgekocht: op 01-12 lag de koers op 3 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1761,7 +1783,7 @@
      "px": 264.83,
      "notional_eur": 1664.84,
      "cost_eur": 1.83,
-     "status": "voorlopig",
+     "status": "bevestigd",
      "reason_nl": "Bijgekocht: op 01-12 lag de koers op 4 van de 4 termijnen hoger dan ervoor."
     },
     {
@@ -1772,30 +1794,8 @@
      "px": 153.07,
      "notional_eur": 681.23,
      "cost_eur": 0.75,
-     "status": "voorlopig",
+     "status": "bevestigd",
      "reason_nl": "Gekocht: op 01-12 lag de koers op 2 van de 4 termijnen hoger dan ervoor."
-    },
-    {
-     "symbol": "AAPL",
-     "name": "Apple",
-     "side": "SELL",
-     "ts": "2026-12-02T14:30:00Z",
-     "px": 352.01,
-     "notional_eur": 3276.95,
-     "cost_eur": 3.6,
-     "status": "voorlopig",
-     "reason_nl": "Deels verkocht: op 01-12 lag de koers op 2 van de 4 termijnen lager dan ervoor."
-    },
-    {
-     "symbol": "SPY",
-     "name": "S&P 500",
-     "side": "BUY",
-     "ts": "2026-12-02T14:30:00Z",
-     "px": 737.95,
-     "notional_eur": 832.46,
-     "cost_eur": 0.87,
-     "status": "voorlopig",
-     "reason_nl": "Bijgekocht: op 01-12 lag de koers op 2 van de 4 termijnen hoger dan ervoor."
     },
     {
      "symbol": "MSFT",
@@ -2332,8 +2332,8 @@
       "px": 351.19
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 351.08
+      "t": "2026-12-02T21:00:00Z",
+      "px": 350.95
      }
     ],
     "AMZN": [
@@ -2814,8 +2814,8 @@
       "px": 262.48
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 262.9
+      "t": "2026-12-02T21:00:00Z",
+      "px": 262.47
      }
     ],
     "GOOGL": [
@@ -3296,8 +3296,8 @@
       "px": 299.98
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 292.83
+      "t": "2026-12-02T21:00:00Z",
+      "px": 291.63
      }
     ],
     "IAEX.AS": [
@@ -3778,8 +3778,8 @@
       "px": 110.62
      },
      {
-      "t": "2026-12-02T15:47:00Z",
-      "px": 111.78
+      "t": "2026-12-02T16:30:00Z",
+      "px": 111.7
      }
     ],
     "MSFT": [
@@ -4260,8 +4260,8 @@
       "px": 475.46
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 472.6
+      "t": "2026-12-02T21:00:00Z",
+      "px": 476.54
      }
     ],
     "NVDA": [
@@ -4742,8 +4742,8 @@
       "px": 156.67
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 150.93
+      "t": "2026-12-02T21:00:00Z",
+      "px": 151.72
      }
     ],
     "SPY": [
@@ -5224,8 +5224,8 @@
       "px": 739.05
      },
      {
-      "t": "2026-12-02T16:04:00Z",
-      "px": 738.83
+      "t": "2026-12-02T21:00:00Z",
+      "px": 738.86
      }
     ]
    }
