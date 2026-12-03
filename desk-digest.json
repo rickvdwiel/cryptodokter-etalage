@@ -1,10 +1,10 @@
 {
   "schema": "desk-digest/v1",
   "paper_only": true,
-  "updated_at": "2026-12-02T16:50:00+01:00",
-  "digest_date": "2026-12-02",
-  "measured_at": "2026-12-02T16:50:00+01:00",
-  "window_4h_utc": "11:49-15:49",
+  "updated_at": "2026-12-03T16:47:00+01:00",
+  "digest_date": "2026-12-03",
+  "measured_at": "2026-12-03T16:47:00+01:00",
+  "window_4h_utc": "11:45-15:45",
   "season": "s2",
   "season_start_utc": "2026-10-11T23:52:41Z",
   "verdict": "HOLD",
@@ -37,6 +37,6 @@
   },
   "summary_nl": [
     "Laatste 4u, 8u en 72u: geen exits, fees €0.",
-    "Sinds seizoensstart s2: totaal €17.403 (−€82.597), PF 0,594, fees €9.243 (cijfers ongewijzigd sinds vrijdag). Eén web.server (pid 6378), laatste tick 16:46 NL, 0 open. Paper-only."
+    "Sinds seizoensstart s2: totaal €17.403 (−€82.597), PF 0,594, fees €9.243 (cijfers ongewijzigd sinds vrijdag). Eén web.server (), laatste tick: zie equity_curve, 0 open. Paper-only."
   ]
 }
